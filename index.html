@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Portal – MyPahad</title>
+  <link rel="stylesheet" href="support.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo-block">
+        <img src="logo.svg" alt="MyPahad logo">
+        <span>MyPahad</span>
+        <span class="tag">Support</span>
+      </a>
+      <div class="header-nav">
+        <a href="https://mypahad.in" class="btn-back">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to MyPahad
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Support Portal</h1>
+    <p>Find video tutorials, step-by-step guides, and quick troubleshooting answers for businesses, deliverers, staff, and customers.</p>
+    
+    <div class="search-container">
+      <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" class="search-input" placeholder="Search for problems, guides, or keywords..." oninput="filterHelp(this.value)">
+    </div>
+  </section>
+
+  <!-- Dashboard Cards Grid -->
+  <main class="dashboard-container">
+    <div class="grid-cards">
+      
+      <!-- Card 1: Businesses / Partners -->
+      <article class="support-card" id="card-business">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+        </div>
+        <h2>Business Partners</h2>
+        <p class="card-desc">For shop owners, service providers, and local sellers listing on MyPahad.</p>
+        <ul class="topic-list">
+          <li class="topic-item">
+            <a href="problems/business-signup.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              How to register &amp; setup shop
+            </a>
+          </li>
+          <li class="topic-item">
+            <a href="problems/business-listings.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Managing product catalog
+            </a>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Card 2: Deliverers / Drivers -->
+      <article class="support-card" id="card-delivery">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2" ry="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h2>Delivery Partners</h2>
+        <p class="card-desc">For delivery riders, drivers, and local runners fulfilling orders.</p>
+        <ul class="topic-list">
+          <li class="topic-item">
+            <a href="problems/delivery-guide.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Accepting &amp; delivering orders
+            </a>
+          </li>
+          <li class="topic-item">
+            <a href="problems/delivery-earnings.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Setting availability &amp; payments
+            </a>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Card 3: Call Receivers / Staff -->
+      <article class="support-card" id="card-staff">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h2>Support Staff</h2>
+        <p class="card-desc">For call center agents, team coordinators, and managers routing requests.</p>
+        <ul class="topic-list">
+          <li class="topic-item">
+            <a href="problems/call-receiver.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Managing &amp; assigning leads
+            </a>
+          </li>
+          <li class="topic-item">
+            <a href="problems/staff-resolution.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Resolving customer complaints
+            </a>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Card 4: Customers -->
+      <article class="support-card" id="card-customer">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h2>Customers</h2>
+        <p class="card-desc">For shoppers tracking orders, requesting refunds, or browsing the platform.</p>
+        <ul class="topic-list">
+          <li class="topic-item">
+            <a href="problems/customer-faq.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Order tracking &amp; help
+            </a>
+          </li>
+          <li class="topic-item">
+            <a href="problems/customer-app.html">
+              <svg class="play-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Downloading &amp; using MyPahad app
+            </a>
+          </li>
+        </ul>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 <a href="https://mypahad.in">MyPahad</a>. All rights reserved. Premium Local Deliveries &amp; Listings.</p>
+  </footer>
+
+  <script>
+    function filterHelp(query) {
+      query = query.trim().toLowerCase();
+      const cards = document.querySelectorAll('.support-card');
+      
+      cards.forEach(card => {
+        let cardHasMatch = false;
+        const items = card.querySelectorAll('.topic-item');
+        
+        items.forEach(item => {
+          const text = item.textContent.toLowerCase();
+          if (text.includes(query)) {
+            item.style.display = 'block';
+            cardHasMatch = true;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+        
+        const titleText = card.querySelector('h2').textContent.toLowerCase();
+        const descText = card.querySelector('.card-desc').textContent.toLowerCase();
+        
+        if (titleText.includes(query) || descText.includes(query)) {
+          cardHasMatch = true;
+          if (query.length > 0) {
+            items.forEach(item => item.style.display = 'block');
+          }
+        }
+        
+        if (cardHasMatch || query === '') {
+          card.style.display = 'flex';
+          // If query is empty, restore item visibility
+          if (query === '') {
+            items.forEach(item => item.style.display = 'block');
+          }
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
